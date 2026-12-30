@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paperhide.baltajmn.dev/sitemap.xml
